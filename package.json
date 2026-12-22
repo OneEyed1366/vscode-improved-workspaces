@@ -2,7 +2,7 @@
   "name": "vscode-improved-workspaces",
   "displayName": "Improved Workspaces",
   "description": "Show or hide any workspace folder, including auto-detected Lerna, Yarn, Pnpm and Rush monorepo packages",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "publisher": "OneEyed1366",
   "repository": "https://github.com/OneEyed1366/vscode-improved-workspaces",
   "license": "SEE LICENSE IN LICENSE",
@@ -48,6 +48,10 @@
       {
         "command": "improvedWorkspaces.updateAll",
         "title": "Improved Workspaces: Sync Workspace Folders"
+      },
+      {
+        "command": "improvedWorkspaces.switchWorktree",
+        "title": "Improved Workspaces: Switch Worktree"
       }
     ],
     "configuration": {
