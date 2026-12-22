@@ -1,11 +1,13 @@
 .vscode/**
 .vscode-test/**
+.codegraph/**
 out/test/**
 src/**
 .gitignore
-vsc-extension-quickstart.md
-**/tsconfig.json
-**/.eslintrc.json
+.prettierrc
+eslint.config.mjs
+tsconfig.json
+yarn.lock
 **/*.map
 **/*.ts
 node_modules

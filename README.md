@@ -39,7 +39,7 @@ You can also configure custom types with a prefix in your JSON settings:
 }
 ```
 
-You can find all options under "Improved Workspaces" in your configurtion.
+You can find all options under "Improved Workspaces" in your configuration.
 
 ## Release Notes
 

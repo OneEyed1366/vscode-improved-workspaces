@@ -1,20 +1,16 @@
 {
   "compilerOptions": {
-    "module": "es2015",
-    "target": "es6",
-    // "outDir": "out",
-    "lib": ["es6"],
-    "sourceMap": true,
-    "moduleResolution": "node",
+    "target": "ES2022",
+    "lib": ["ES2022"],
+    "module": "ESNext",
+    "moduleResolution": "bundler",
     "rootDir": "src",
-    "allowSyntheticDefaultImports": true,
-    "importHelpers": true,
+    "noEmit": true,
+    "strict": true,
     "esModuleInterop": true,
-    "strict": true /* enable all strict type-checking options */
-    /* Additional Checks */
-    // "noImplicitReturns": true, /* Report error when not all code paths in function return a value. */
-    // "noFallthroughCasesInSwitch": true, /* Report errors for fallthrough cases in switch statement. */
-    // "noUnusedParameters": true,  /* Report errors on unused parameters. */
+    "isolatedModules": true,
+    "resolveJsonModule": true,
+    "skipLibCheck": true
   },
-  "exclude": ["node_modules", ".vscode-test"]
+  "include": ["src"]
 }

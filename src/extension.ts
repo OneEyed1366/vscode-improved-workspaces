@@ -1,4 +1,3 @@
-// eslint-disable-next-line unicorn/import-style
 import path from "path"
 import { getWorkspace } from "ultra-runner"
 import { planFolderUpdate, resolveExcludeGlob } from "./workspace-folders"
@@ -249,5 +248,5 @@ export function activate(context: ExtensionContext) {
 
 // this method is called when your extension is deactivated
 export function deactivate() {
-  true
+  // noop
 }
