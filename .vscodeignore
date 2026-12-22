@@ -10,6 +10,8 @@ src/**
 eslint.config.mjs
 tsconfig.json
 yarn.lock
+pnpm-lock.yaml
+pnpm-workspace.yaml
 **/*.map
 **/*.ts
 node_modules

@@ -111,17 +111,18 @@
     }
   },
   "scripts": {
-    "vscode:prepublish": "yarn run package",
+    "vscode:prepublish": "npm run package",
     "compile": "esbuild src/extension.ts --bundle --external:vscode --platform=node --format=cjs --sourcemap --outfile=out/extension.js",
-    "watch": "yarn run compile --watch",
-    "package": "yarn run check-types && esbuild src/extension.ts --bundle --external:vscode --platform=node --format=cjs --minify --outfile=out/extension.js",
+    "watch": "esbuild src/extension.ts --bundle --external:vscode --platform=node --format=cjs --sourcemap --outfile=out/extension.js --watch",
+    "package": "tsc --noEmit && esbuild src/extension.ts --bundle --external:vscode --platform=node --format=cjs --minify --outfile=out/extension.js",
     "check-types": "tsc --noEmit",
     "lint": "eslint src",
     "format": "prettier --write \"src/**/*.ts\"",
-    "pretest": "yarn run check-types && yarn run lint",
+    "pretest": "tsc --noEmit && eslint src",
     "test": "vitest run",
     "test:watch": "vitest",
-    "release": "vsce package && vsce publish"
+    "vsix": "npx --yes @vscode/vsce package --no-dependencies",
+    "release": "npx --yes @vscode/vsce package --no-dependencies && npx --yes @vscode/vsce publish --no-dependencies"
   },
   "devDependencies": {
     "@eslint/js": "^9.22.0",
