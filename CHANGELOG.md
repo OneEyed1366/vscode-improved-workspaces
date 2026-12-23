@@ -1,5 +1,9 @@
 # Release Notes
 
+## 1.1.0
+
+- Switch Worktree command swaps a repository's workspace folders to another git worktree in place
+
 ## 1.0.0
 
 - Fork of vscode-monorepo-workspace, renamed to Improved Workspaces

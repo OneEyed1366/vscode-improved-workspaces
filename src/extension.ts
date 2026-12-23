@@ -1,6 +1,11 @@
-// eslint-disable-next-line unicorn/import-style
 import path from "path"
 import { getWorkspace } from "ultra-runner"
+import {
+  applyPendingExcludes,
+  registerWorktreeStatusBar,
+  SWITCH_COMMAND,
+  switchWorktree,
+} from "./switch-worktree"
 import { planFolderUpdate, resolveExcludeGlob } from "./workspace-folders"
 import {
   commands,
@@ -243,11 +248,14 @@ export function activate(context: ExtensionContext) {
       () => openPackage(PackageAction.workspaceFolder)
     ),
     commands.registerCommand("improvedWorkspaces.updateAll", () => updateAll()),
-    commands.registerCommand("improvedWorkspaces.select", () => select())
+    commands.registerCommand("improvedWorkspaces.select", () => select()),
+    commands.registerCommand(SWITCH_COMMAND, () => switchWorktree(context))
   )
+  registerWorktreeStatusBar(context)
+  void applyPendingExcludes(context)
 }
 
 // this method is called when your extension is deactivated
 export function deactivate() {
-  true
+  // noop
 }
